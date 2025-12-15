@@ -34,7 +34,7 @@ O sistema exibe informações como **frase**, **autor** e **categoria**, possibi
 - Fetch API
 
 ### Outros
-- Git e GitHub
+- GitHub
 - Deploy na Vercel
 
 ---
@@ -44,25 +44,24 @@ O sistema exibe informações como **frase**, **autor** e **categoria**, possibi
 ### Página Inicial (Home)
 - Exibição de frases inspiradoras
 - Visualização de autor e categoria
-- Fundo animado com slideshow de imagens
+- Permite favoritar frases
+- Botões(gerar nova frase, favoritar, copiar e ver favoritos)
 
 ### Página de Favoritos
 - Listagem das frases favoritadas
 - Exibição de frase, autor e categoria
 - Remoção de frases dos favoritos
 - Atualização automática da lista
+- Botões de remover a frase favorita e de voltar.
+
 
 ---
 
 ## 🔌 Endpoints da API
 
-### GET `/api/favoritos`
-- Retorna todas as frases favoritadas
-
-### DELETE `/api/favoritos/{id}`
-- Remove uma frase dos favoritos pelo identificador
-
----
+http://localhost:3000/
+http://localhost:3000/favoritos
+http://localhost:3000/api/favoritos
 
 ## 🗄 Banco de Dados
 
@@ -97,8 +96,6 @@ O sistema exibe informações como **frase**, **autor** e **categoria**, possibi
 
 ### Melhorias Futuras
 - Sistema de login de usuários
-- Evitar favoritos duplicados
-- Busca e filtros por categoria
 - Melhorar responsividade para dispositivos móveis
 
 ---
@@ -115,5 +112,3 @@ O projeto é compatível com **Vercel**, utilizando variáveis de ambiente para 
 - O projeto atende aos requisitos da disciplina **Programação Web II**
 
 ---
-
-**Desenvolvido para fins acadêmicos.**
